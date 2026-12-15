@@ -29,6 +29,8 @@
 	<key>UIApplicationSceneManifest</key>
 	<key>NSFaceIDUsageDescription</key>
     <string>Wiremit uses Face ID to confirm it is you before showing card details.</string>
+	<key>NSCameraUsageDescription</key>
+    <string>Wiremit uses the camera to photograph your identity document and to check that you are present.</string>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
 		<false/>
