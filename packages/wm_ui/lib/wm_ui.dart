@@ -11,3 +11,5 @@ export 'src/components/wm_amount_display.dart';
 export 'src/tokens/card_palette.dart';
 export 'src/components/wm_list_row.dart';
 export 'src/components/wm_card_tile.dart';
+export 'src/components/wm_segmented_control.dart';
+export 'src/components/wm_step_indicator.dart';
