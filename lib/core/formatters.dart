@@ -57,3 +57,21 @@ String formatUpdated(DateTime updatedAt, DateTime now) {
   if (minutes < 60) return 'Updated $minutes min ago';
   return 'Updated ${_hhmm(updatedAt)}';
 }
+
+/// "4000001234564417" -> "4000 0012 3456 4417".
+String formatCardNumber(String digits) {
+  final clean = digits.replaceAll(RegExp(r'\D'), '');
+  final buffer = StringBuffer();
+  for (var i = 0; i < clean.length; i++) {
+    if (i > 0 && i % 4 == 0) buffer.write(' ');
+    buffer.write(clean[i]);
+  }
+  return buffer.toString();
+}
+
+/// 42 -> "0:42", 75 -> "1:15".
+String formatCountdown(int seconds) {
+  final minutes = seconds ~/ 60;
+  final rest = (seconds % 60).toString().padLeft(2, '0');
+  return '$minutes:$rest';
+}
