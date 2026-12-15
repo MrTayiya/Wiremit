@@ -321,8 +321,8 @@ The brief allows low-level packages only: no UI kits, and no identity or livenes
 
 | Device | Android version | Result |
 |---|---|---|
-| Android Studio emulator (the author's machine, Windows) | *(fill in)* | Dashboard, card screen, Show details, add to Google Wallet |
-| Real Android phone | *(fill in)* | *(to be tested and filled in)* |
+| Android Studio emulator (the author's machine, Windows) | Android 17.0.0 | Dashboard, card screen, Show details, add to Google Wallet |
+| Real Android phone |               |                       |
 
 Apple Wallet and iOS were **not** tested: the project was developed on Windows, where iOS apps cannot be built. The iOS side is written to compile (permission text, Face ID text), but it is untested.
 
