@@ -19,3 +19,9 @@
 - 2026-12-14: No intl, equatable or freezed: small hand-written formatters and models keep the dependency list short.
 - 2026-12-14: Dashboard JSON holds only a safe card summary (last 4 digits). Full card details are mocked separately and fetched on demand in the wallet flow.
 - 2026-12-14: Identity status and wallet status live in memory only (reset on restart), so reviewers can run each flow repeatedly.
+- 2026-12-14: Developer options (fail dashboard load, fail liveness) sit in the Settings sheet in every build, not only debug, so a reviewer can see the failure states on any build.
+- 2026-12-14: Theme override and hide-balance are saved with shared_preferences, the only extra package so far; the settings are small key-value pairs, so a database would be overkill.
+- 2026-12-14: Pull to refresh keeps the old data visible while loading; a failed refresh replaces it with the error state and a Retry button, so the failure can't be missed.
+- 2026-12-14: The dashboard never navigates itself: it takes callbacks (open card, start verification, see all), and a control whose callback is missing is hidden. 
+- 2026-12-14: Identity banner uses a solid border and a status tint instead of the wireframe's dashed outline, so "in review" and "verified" can be shown in the same component.
+- 2026-12-14: The wallet name in the "In ... Wallet" chip comes from the platform: Apple Wallet on iOS, Google Wallet otherwise.
