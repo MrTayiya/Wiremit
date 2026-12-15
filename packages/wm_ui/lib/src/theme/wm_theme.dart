@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../tokens/colors.dart';
 import '../tokens/typography.dart';
 
-/// Turns the tokens into Flutter [ThemeData]. Keep this file thin: all values
+/// Turns the tokens into Flutter [ThemeData].This file is thin because all values
 /// come from the tokens.
 abstract final class WmTheme {
   static ThemeData light() => _build(WmColors.light, Brightness.light);
