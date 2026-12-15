@@ -264,8 +264,6 @@ Wiremit/
 └── .github/workflows/ci.yml    Analyze and test on every push
 ```
 
-The rule that keeps this easy to read: **screens only talk to providers, providers only talk to interfaces, and interfaces are implemented in `data/` or `core/`.** Swapping a mock for a real service means changing one line in one wiring file.
-
 ---
 
 ## Architecture and patterns
