@@ -1,17 +1,37 @@
-# wiremit
+# Wiremit
 
-A new Flutter project.
+Mocked Wiremit app: dashboard, add card to Apple/Google Wallet, and identity
+verification with a liveness check. No backend; everything will be running on provided mock data.
 
-## Getting Started
+## Requirements
+- Flutter 3.50.3 (stable), Dart 3.14.3
 
-This project is a starting point for a Flutter application.
+## Run from a fresh clone
+_To be completed._
 
-A few resources to get you started if this is your first Flutter project:
+## Run the tests
+_To be completed._
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Devices tested and debug switches
+_To be completed._
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Architecture and patterns
+_To be completed._
+
+## Privacy note
+_To be completed._
+
+## Performance note
+_To be completed._
+
+## Packages
+_To be completed._
+
+## UX rationale
+_To be completed._
+
+## Assumptions and next steps
+_To be completed._
+
+## More
+- [DECISIONS.md](DECISIONS.md): dated log of decisions and dead ends
