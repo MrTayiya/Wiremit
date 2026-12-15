@@ -13,3 +13,9 @@
 - 2026-12-14: Icons use Flutter's outlined Material icons at 24 px. A custom 1.5 px stroke icon set was skipped to protect the time budget; noted as a next step.
 - 2026-12-14: Selected segment uses the dark text colour, not green: the brief reserves green for primary actions.
 - 2026-12-14: Temporary preview screen replaces the starter app until the real component gallery exists.
+- 2026-12-14: Money is stored as integer minor units (cents), never doubles, to avoid rounding errors.
+- 2026-12-14: Riverpod 3 with Notifier/AsyncNotifier. Its automatic provider retry is switched off app-wide so a failed load shows the error state straight away and the Retry button is the only retry.
+- 2026-12-14: Sample activity in the JSON uses "minutesAgo" offsets, so "Today, 08:12"-style labels always look current.
+- 2026-12-14: No intl, equatable or freezed: small hand-written formatters and models keep the dependency list short.
+- 2026-12-14: Dashboard JSON holds only a safe card summary (last 4 digits). Full card details are mocked separately and fetched on demand in the wallet flow.
+- 2026-12-14: Identity status and wallet status live in memory only (reset on restart), so reviewers can run each flow repeatedly.

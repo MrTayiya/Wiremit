@@ -1,0 +1,49 @@
+{
+  "customer": {
+    "id": "cus_001",
+    "firstName": "Rudo",
+    "lastName": "Moyo",
+    "maskedPhone": "+263 77 *** 4567"
+  },
+  "balance": { "amount": 124050, "currency": "USD" },
+  "card": {
+    "id": "card_001",
+    "name": "Wiremit Visa",
+    "brand": "Visa",
+    "last4": "4417",
+    "holderName": "RUDO MOYO",
+    "expiryMonth": 8,
+    "expiryYear": 2029,
+    "status": "active"
+  },
+  "recentActivity": [
+    {
+      "id": "act_a1",
+      "counterparty": "Tariro M.",
+      "amount": { "amount": 10000, "currency": "USD" },
+      "status": "pending",
+      "minutesAgo": 12
+    },
+    {
+      "id": "act_a2",
+      "counterparty": "Tendai C.",
+      "amount": { "amount": 4500, "currency": "USD" },
+      "status": "paid",
+      "minutesAgo": 180
+    },
+    {
+      "id": "act_a3",
+      "counterparty": "Farai N.",
+      "amount": { "amount": 25000, "currency": "USD" },
+      "status": "failed",
+      "minutesAgo": 1700
+    },
+    {
+      "id": "act_a4",
+      "counterparty": "Chipo K.",
+      "amount": { "amount": 7550, "currency": "USD" },
+      "status": "cancelled",
+      "minutesAgo": 3000
+    }
+  ]
+}
