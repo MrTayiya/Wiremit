@@ -16,3 +16,7 @@ export 'src/components/wm_step_indicator.dart';
 export 'src/components/wm_banner.dart';
 export 'src/components/wm_skeleton.dart';
 export 'src/components/wm_state_view.dart';
+export 'src/components/wm_card_face.dart';
+export 'src/components/wm_code_input.dart';
+export 'src/components/wm_progress_bar.dart';
+export 'src/components/wm_wallet_button.dart';
