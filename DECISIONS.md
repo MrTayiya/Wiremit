@@ -7,3 +7,9 @@
 - 2026-12-14: I kept the wireframe green but darkened it (#1B7F3B light, #4CC273 dark): the bright wireframe green gives white text only ~2.8:1, below WCAG AA 4.5:1.
 - 2026-12-14: Palette contrast is enforced by a unit test in `wm_ui`, so any future colour change that breaks AA fails CI.
 - 2026-12-14: Flutter 3.50 deprecates `package:flutter/material.dart`, so the app and `wm_ui` both use the standalone `material_ui` package. Only its low-level primitives (Material, InkWell, ThemeData, Semantics) are used; every component is built by hand. I listed this in the README package table.
+- 2026-12-14: Components are built from Flutter's low-level widgets (Material, InkWell, Semantics), not a component kit, and read only from tokens.
+- 2026-12-14: Card artwork gets its own tokens (`WmCardPalette`): a physical card looks the same in light and dark mode.
+- 2026-12-14: Status chips always show a word, never colour alone, so meaning survives colour blindness.
+- 2026-12-14: Icons use Flutter's outlined Material icons at 24 px. A custom 1.5 px stroke icon set was skipped to protect the time budget; noted as a next step.
+- 2026-12-14: Selected segment uses the dark text colour, not green: the brief reserves green for primary actions.
+- 2026-12-14: Temporary preview screen replaces the starter app until the real component gallery exists.
